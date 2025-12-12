@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>AgroBot Assistant</title>
+    <style>
+        body {
+            font-family: Arial;
+        }
+
+        #chat {
+            height: 400px;
+            overflow-y: scroll;
+            border: 1px solid #ccc;
+            padding: 10px;
+        }
+
+        input {
+            width: 80%;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>🌾 AgroBot – AI Agricultural Assistant</h2>
+
+    <div id="chat"></div>
+
+    <input id="msg" placeholder="Ask your agricultural question...">
+    <button onclick="sendMessage()">Send</button>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
